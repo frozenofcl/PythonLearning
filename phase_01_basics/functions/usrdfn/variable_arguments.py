@@ -11,4 +11,4 @@ def print_user_profile(username, **kwargs):
 
 if __name__ == "__main__":
     print("Sum of numbers:", sum_all(10, 20, 30, 40))
-    print_user_profile("Frozen-47", role="Student", repo="PythonLearning", status="Active")
+    print_user_profile("frozenofcl", role="Student", repo="PythonLearning", status="Active")
