@@ -1,3 +1,4 @@
+
 # Python Learning
 
 My Python journey.
@@ -117,3 +118,19 @@ python <path_to_file.py>
 ## Configuration Note
 - All codebase files are named in `snake_case`.
 - Bytecode directories (`__pycache__/` and `.pyc` files) are untracked via `.gitignore`.
+
+
+
+<hr>
+
+<p align="center">
+  <a href="https://frozenn.in">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-light.svg">
+      <img alt="Frozen" src="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-light.svg">
+    </picture>
+  </a>
+</p>
+
+<hr>
