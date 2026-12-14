@@ -1,10 +1,10 @@
-import hashlib
+import hashlib as h
 
-original_data = "Hello123"  #helloo world
+original_data = "helloo world"  #helloo world
 
 stored_hash = "671f53df225ff0c84208b7059e465a21f704d1404a37a632715b4e2bfa113fa4"
 
-calculated_hash = hashlib.sha256(
+calculated_hash = h.sha256(
     original_data.encode("utf-8")
 ).hexdigest()
 
